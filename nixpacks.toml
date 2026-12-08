@@ -1,0 +1,7 @@
+# ffmpeg مطلوب لامر .ستيكر (تحويل الصور والفيديو لملصقات webp)
+# Railway بياخد الاعدادات دي تلقائيا وقت البناء
+[phases.setup]
+aptPkgs = ["ffmpeg"]
+
+[start]
+cmd = "node index.js"
