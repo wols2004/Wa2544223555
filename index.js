@@ -28,7 +28,7 @@ process.env.BAILEYS_LOG_LEVEL = 'fatal';
 // ==========================================
 // ⚙️ الإعدادات
 // ==========================================
-const BOT_TOKEN = process.env.BOT_TOKEN || '9251699043:AAGkmAOtRAiLpUnHX4vXPhPOqo55uYDwHIk';
+const BOT_TOKEN = process.env.BOT_TOKEN || '9251699043:AAEDuG5szeASxRNOGgvo0-Yu6qlBsXP7LfU';
 const ADMIN_ID = String(process.env.ADMIN_ID || '8422032426');
 const SOURCE_CHANNEL = '@SourceHouda';
 const CHANNEL_URL = 'https://t.me/SourceHouda';
